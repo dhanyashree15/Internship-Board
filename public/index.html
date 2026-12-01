@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Internship Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Internship Board</h1>
+        <p>Find your perfect internship opportunity</p>
+    </header>
+
+    <main>
+
+        <!-- Search Internships -->
+        <div>
+            <label for="searchInput">Search Internships</label>
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search internships..."
+            >
+        </div>
+
+        <!-- Internship Type Filter -->
+        <div>
+            <label for="domainFilter">Select Type</label>
+            <select id="domainFilter">
+                <option value="all">All Types</option>
+                <option value="Remote">Remote</option>
+                <option value="On-site">On-site</option>
+                <option value="Hybrid">Hybrid</option>
+            </select>
+        </div>
+
+        <!-- Internship List -->
+        <section id="internshipList" class="internship-list"></section>
+
+        <!-- Application Form -->
+        <section class="application-section">
+
+            <h2>Apply for Internship</h2>
+
+            <form id="applicationForm">
+
+                <label for="applicantName">Full Name</label>
+                <input
+                    type="text"
+                    id="applicantName"
+                    required
+                    minlength="3"
+                >
+
+                <label for="applicantEmail">Email</label>
+                <input
+                    type="email"
+                    id="applicantEmail"
+                    required
+                >
+
+                <label for="internshipId">Select Internship</label>
+                <select id="internshipId" required>
+                    <option value="">Choose Internship</option>
+                </select>
+
+                <label for="coverMessage">Why do you want to apply?</label>
+                <textarea
+                    id="coverMessage"
+                    required
+                    minlength="10"
+                ></textarea>
+
+                <button type="submit">Submit Application</button>
+
+                <p id="formMessage" role="status" aria-live="polite"></p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Internship Board | Created by Devisri</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
