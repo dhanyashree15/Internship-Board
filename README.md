@@ -245,11 +245,11 @@ The database stores internship and application information.
 
 ## Author
 
-**DEVISRI R**
+**DHANYA SHREE K**
 
 ## Repository
 
-https://github.com/devisrir25cse/Internship-Board
+https://github.com/dhanyashree15/Internship-Board
 
 ## Project Walkthrough Video
 
