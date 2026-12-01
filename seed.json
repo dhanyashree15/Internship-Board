@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Web Developer Intern",
+    "company": "Tech Solutions",
+    "location": "Coimbatore",
+    "type": "Remote",
+    "description": "Frontend development internship",
+    "status": "Open"
+  },
+  {
+    "title": "Java Developer Intern",
+    "company": "Code Academy",
+    "location": "Chennai",
+    "type": "On-site",
+    "description": "Java programming internship",
+    "status": "Open"
+  }
+]
